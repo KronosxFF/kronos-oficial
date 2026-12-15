@@ -1,33 +1,23 @@
-# Kronosx — Mídia e Parcerias (`@kronosx`)
+# KRONOS — Vitrine Digital Oficial (`@kronosx`)
 
-Página profissional de parcerias e publicidade do criador `@kronosx`, construída em HTML, CSS e JavaScript puros para máximo desempenho em celular e computador.
+Site estático multi-seção publicado no GitHub Pages em `https://kronosxff.github.io/kronos-parcerias/`.
 
-## Estrutura do projeto
+## Estrutura de páginas internas
 
-- `index.html` — Página principal com SEO (título, descrição, Open Graph e Twitter Card)
-- `assets/styles.css` — Estilos visuais (escuro com verde neon e layout responsivo)
-- `assets/config.js` — **Arquivo único para trocar o canal de contato** (Instagram Direct, WhatsApp ou E-mail comercial)
-- `assets/app.js` — Interações (filtros de formato, construtor de briefing, botão de copiar, lightbox dos prints e gráfico de Reels)
-- `assets/favicon.svg` — Ícone da aba do navegador
-- `assets/img/` — Imagens otimizadas do personagem Kronos, prints reais do painel e `og-share.jpg` (1200×630)
-- `.github/workflows/pages.yml` — Publicação automática no GitHub Pages a cada `push` na branch `main`
+- `/` — Vitrine principal limpa (sem números/prints/prova social)
+- `/codigo-das-views/` — Página completa de vendas do curso Código das Views (formatos em vídeo, prova real com prints do painel, o que vem dentro, planos Básico R$ 27 e Completo R$ 37 com checkout Cakto, garantia de 7 dias e FAQ)
+- `/parcerias/` — Página de Mídia e Parcerias (preservada na íntegra com briefing para `kronos.mvp01@gmail.com`)
+- `/skills/` — Índice das Skills Avulsas
+  - `/skills/prompt-mestre-viral/`
+  - `/skills/skill-de-roteiro-viral/`
+  - `/skills/skill-de-edicao/`
+  - `/skills/biblioteca-de-prompts/`
+- `/comunidade/` — Espaço reservado para lançamento futuro com lista de espera
 
-## Como trocar o canal de contato
+## Como ativar preços e checkouts das Skills Avulsas depois
 
-Abra o arquivo `assets/config.js` e edite apenas `canal` e o campo correspondente:
+Edite apenas o arquivo `assets/config.js`, na chave `window.KRONOS_SITE.skills`:
 
-- **E-mail comercial (padrão ativo):** `canal: "email"` (`kronos.mvp01@gmail.com`, assunto `"Proposta de parceria — @kronosx"`)
-- **Direct do Instagram (segunda opção já integrada):** `https://ig.me/m/kronosx`
-- **WhatsApp comercial:** mude para `canal: "whatsapp"` e preencha `whatsappNumero: "5511999999999"` (DDI + DDD + número, só números)
-
-## Como conectar seu domínio próprio com HTTPS (GitHub Pages)
-
-1. No seu provedor de domínio (Hostinger, Registro.br ou Cloudflare), adicione os 4 registros `A` apontando o domínio raiz (`@`) para os IPs do GitHub Pages:
-   - `185.199.108.153`
-   - `185.199.109.153`
-   - `185.199.110.153`
-   - `185.199.111.153`
-2. Adicione 1 registro `CNAME` com nome `www` apontando para `kronosxff.github.io`.
-3. No GitHub, abra **Settings → Pages → Custom domain**, digite seu domínio (ex.: `kronosx.site`) e clique em **Save**.
-4. Aguarde a verificação do DNS (alguns minutos) e marque **Enforce HTTPS**.
-5. Atualize a URL da tag `og:image` e `twitter:image` em `index.html` para usar o novo domínio.
+1. Preencha `preco` (ex.: `"R$ 19,90"`).
+2. Cole o link de checkout em `checkoutUrl` (ex.: `"https://pay.cakto.com.br/..."`).
+3. Faça commit e push na branch `main` — o GitHub Actions publica automaticamente.
