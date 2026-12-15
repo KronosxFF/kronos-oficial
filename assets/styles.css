@@ -146,7 +146,7 @@ nav.site-nav a[aria-current="page"]{
    VITRINE PRINCIPAL (PÁGINA INICIAL — CLEAN, DIRETA E SEM PROVA SOCIAL)
    ========================================================================== */
 .vitrine-hero{
-  position:relative;padding:38px 0 26px;text-align:center;overflow:hidden;
+  position:relative;padding:24px 0 18px;text-align:center;overflow:hidden;
 }
 .vitrine-hero::before{
   content:"";position:absolute;inset:0;pointer-events:none;
@@ -157,26 +157,34 @@ nav.site-nav a[aria-current="page"]{
   max-width:680px;margin:0 auto;
 }
 .vitrine-avatar-stage{
-  position:relative;width:134px;height:316px;
+  position:relative;width:130px;height:192px;
   display:flex;align-items:center;justify-content:center;
-  border-radius:24px;overflow:hidden;
+  border-radius:22px;overflow:hidden;
   border:1.5px solid rgba(0,230,122,.42);
   background:#1d1d1f;
-  box-shadow:0 0 54px rgba(0,230,122,.24),0 20px 50px rgba(0,0,0,.6);
-  margin-bottom:20px;
+  box-shadow:0 0 46px rgba(0,230,122,.22),0 16px 40px rgba(0,0,0,.55);
+  margin-bottom:14px;
 }
 .vitrine-avatar-stage img{
-  width:100%;height:100%;object-fit:contain;object-position:center center;display:block;
+  width:100%;height:100%;object-fit:cover;object-position:center top;display:block;
 }
 .vitrine-title{
-  font-size:clamp(2.3rem,7vw,3.6rem);
+  font-size:clamp(2.1rem,6.5vw,3.3rem);
   font-weight:900;letter-spacing:.06em;line-height:1;
-  margin:10px 0 10px;
+  margin:8px 0 8px;
 }
 .vitrine-sub{
-  color:var(--mut);font-size:clamp(1rem,2.6vw,1.18rem);
+  color:var(--mut);font-size:clamp(1rem,2.6vw,1.15rem);
   max-width:30em;font-weight:500;
 }
+.vitrine-call{
+  margin-top:14px;display:inline-flex;align-items:center;gap:6px;
+  text-decoration:none;font-size:.86rem;font-weight:800;letter-spacing:.04em;
+  color:var(--neon2);background:rgba(0,230,122,.1);
+  border:1px solid rgba(0,230,122,.32);border-radius:999px;
+  padding:8px 16px;transition:background .15s,color .15s,transform .15s;
+}
+.vitrine-call:hover{background:var(--neon);color:#02150a;transform:translateY(-1px)}
 
 /* Divisória sutil luminosa inspirada na referência */
 .glow-divider{
@@ -369,8 +377,8 @@ nav.site-nav a[aria-current="page"]{
 
 @media(max-width:740px){
   .wrap,.wrap-narrow{padding:0 16px}
-  .vitrine-hero{padding:24px 0 18px}
-  .vitrine-avatar-stage{width:124px;height:292px;margin-bottom:16px}
+  .vitrine-hero{padding:18px 0 12px}
+  .vitrine-avatar-stage{width:112px;height:166px;margin-bottom:12px;border-radius:18px}
   .showcase-card{padding:14px}
   .showcase-banner{min-height:190px}
   .showcase-banner.cdv-banner{
