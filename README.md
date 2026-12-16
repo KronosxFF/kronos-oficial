@@ -1,6 +1,6 @@
 # KRONOS — Vitrine Digital Oficial (`@kronosx`)
 
-Site estático multi-seção publicado no GitHub Pages em `https://kronosxff.github.io/kronos-parcerias/`.
+Site estático multi-seção publicado no GitHub Pages em `https://kronosxff.github.io/kronos-oficial/`.
 
 ## Estrutura de páginas internas
 
