@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://kronosxff.github.io/kronos-parcerias/assets/img/og-share.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Narrow:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton+SC&family=Archivo:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -46,14 +46,17 @@
 
   <!-- TOPO LIMPO DA VITRINE -->
   <div class="vitrine-hero">
+    <div class="hero-watermark" aria-hidden="true">KRONOS</div>
     <div class="wrap-narrow vitrine-hero-in">
-      <div class="vitrine-avatar-stage">
-        <img src="assets/img/kronos-topo.webp" fetchpriority="high" decoding="async" alt="Personagem 3D oficial do Kronos com camiseta oversized cinza e corrente KRONOS">
+      <div class="vitrine-avatar-wrap">
+        <div class="vitrine-avatar-stage">
+          <img src="assets/img/kronos-topo.webp" fetchpriority="high" decoding="async" alt="Personagem 3D oficial do Kronos com camiseta oversized cinza e corrente KRONOS">
+        </div>
       </div>
       <span class="pill"><span class="dot"></span> @kronosx · Vitrine oficial</span>
-      <h1 class="vitrine-title">KRONOS</h1>
+      <h1 class="vitrine-title" data-scramble-in data-scramble-delay="120">KRONOS</h1>
       <p class="vitrine-sub">tudo do Kronos num lugar só, escolha o que você procura</p>
-      <a class="vitrine-call" href="#secoes">Toque no que você procura abaixo ↓</a>
+      <a class="vitrine-call" href="#secoes" data-scramble-hover>Toque no que você procura abaixo <span class="arrow-bob">↓</span></a>
     </div>
   </div>
 
@@ -62,11 +65,12 @@
     <div class="wrap-narrow">
 
       <!-- 01 · CARD PRINCIPAL EM DESTAQUE: CÓDIGO DAS VIEWS -->
-      <a class="showcase-card featured" href="codigo-das-views/" aria-label="Abrir página interna do Código das Views">
+      <a class="showcase-card featured" data-tilt-scroll href="codigo-das-views/" aria-label="Abrir página interna do Código das Views">
         <div class="showcase-banner cdv-banner">
           <span class="banner-icon" aria-hidden="true">01</span>
           <span class="banner-arrow" aria-hidden="true">→</span>
           <div class="cdv-banner-copy">
+            <span class="banner-sub-code">// DESTAQUE PRINCIPAL</span>
             <span class="banner-title">CÓDIGO <span class="accent">DAS VIEWS</span></span>
           </div>
           <div class="cdv-banner-portrait">
@@ -88,14 +92,14 @@
           </div>
         </div>
         <div class="showcase-foot">
-          <span class="showcase-cta primary">Explorar Código das Views →</span>
+          <span class="showcase-cta primary" data-scramble-hover>Explorar Código das Views →</span>
         </div>
       </a>
 
       <div class="glow-divider" aria-hidden="true"></div>
 
       <!-- 02 · PARCERIAS E PUBLICIDADE -->
-      <a class="showcase-card" href="parcerias/" aria-label="Abrir página interna de Parcerias e Publicidade">
+      <a class="showcase-card" data-tilt-scroll href="parcerias/" aria-label="Abrir página interna de Parcerias e Publicidade">
         <div class="showcase-banner parcerias-bg">
           <img class="scene-fill" src="assets/img/cena-novelinha-3d.webp" loading="lazy" decoding="async" alt="Cena de novelinha 3D do Kronos para parcerias e publicidade">
           <div class="scene-scrim" aria-hidden="true"></div>
@@ -121,7 +125,7 @@
           </div>
         </div>
         <div class="showcase-foot">
-          <span class="showcase-cta secondary">Ver formatos de parceria →</span>
+          <span class="showcase-cta secondary" data-scramble-hover>Ver formatos de parceria →</span>
         </div>
       </a>
 
@@ -203,7 +207,7 @@
       <div class="glow-divider" aria-hidden="true"></div>
 
       <!-- 04 · COMUNIDADE (EM BREVE) -->
-      <a class="showcase-card" href="comunidade/" aria-label="Abrir página interna da Comunidade Kronos">
+      <a class="showcase-card" data-tilt-scroll href="comunidade/" aria-label="Abrir página interna da Comunidade Kronos">
         <div class="showcase-banner comunidade-bg">
           <span class="banner-icon" aria-hidden="true">04</span>
           <span class="banner-arrow" aria-hidden="true">→</span>
@@ -227,7 +231,7 @@
           </div>
         </div>
         <div class="showcase-foot">
-          <span class="showcase-cta muted">Entrar na lista de espera →</span>
+          <span class="showcase-cta muted" data-scramble-hover>Entrar na lista de espera →</span>
         </div>
       </a>
 
